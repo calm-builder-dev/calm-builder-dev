@@ -26,6 +26,10 @@ An Actor is a small app that runs on Apify's cloud, so there is nothing to insta
 - **Social media:** [Instagram](https://apify.com/calm_builder/instagram-scraper) · [Facebook posts](https://apify.com/calm_builder/facebook-posts-scraper) · [YouTube](https://apify.com/calm_builder/youtube-scraper) · [Reddit](https://apify.com/calm_builder/reddit-scraper) · [X / Twitter](https://apify.com/calm_builder/twitter-posts-scraper)
 - **Ads, search and leads:** [Facebook Ads Library](https://apify.com/calm_builder/facebook-ads-library-scraper) · [Google Ads Transparency](https://apify.com/calm_builder/google-ads-transparency-scraper) · [Google Search results](https://apify.com/calm_builder/google-search-scraper) · [Website contacts](https://apify.com/calm_builder/website-contact-scraper)
 
+## Code examples
+
+- [Keepa Amazon price history](https://github.com/calm-builder-dev/keepa-amazon-price-history): find deals and export price history, in Python and JavaScript
+
 ## Ways to use them
 
 - **In the browser:** open an Actor, fill in the form and press Start.
