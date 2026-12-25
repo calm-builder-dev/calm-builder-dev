@@ -28,6 +28,7 @@ An Actor is a small app that runs on Apify's cloud, so there is nothing to insta
 
 ## Code examples
 
+- [Facebook Marketplace listings](https://github.com/calm-builder-dev/facebook-marketplace-scraper): compare asking prices and catch new listings, in Python and JavaScript
 - [Keepa Amazon price history](https://github.com/calm-builder-dev/keepa-amazon-price-history): find deals and export price history, in Python and JavaScript
 
 ## Ways to use them
